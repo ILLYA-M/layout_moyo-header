@@ -1,0 +1,67 @@
+html {
+  font-variation-settings: "wdth" 100;
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+}
+
+body {
+  margin: 0;
+}
+
+.header {
+  background-color: #fff;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  display: flex;
+}
+
+.nav {
+  display: flex;
+}
+
+.nav__link {
+  color: #000;
+  text-transform: uppercase;
+  font-size: 12px;
+  line-height: 60px;
+  text-decoration: none;
+  display: block;
+  position: relative;
+}
+
+.nav__link:hover {
+  color: #00acdc;
+}
+
+.logo {
+  display: flex;
+}
+
+.is-active {
+  color: #00acdc;
+}
+
+.is-active:after {
+  content: "";
+  background-color: #00acdc;
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.nav__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.nav__list li:not(:last-child) {
+  margin-right: 20px;
+}
+/*# sourceMappingURL=index.2cdaf7bc.css.map */
